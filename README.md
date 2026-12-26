@@ -3,7 +3,7 @@
 Портфолио независимой студии дизайна и разработки сайтов.
 
 Сайт: https://chooomi.github.io/tolk/
-Контакт: https://t.me/talking_about_sense
+Контакт: https://t.me/Egor_Farafonof_gey
 
 MONO, Tandem и «Глубина» — концептуальные проекты. Бриф формируется в браузере; отправки данных на сервер нет.
 
