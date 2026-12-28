@@ -1,4 +1,4 @@
-import {PROJECTS,CONTACT,routeFromHash,createBrief,telegramURL} from './data.js?v=brief2';
+import {PROJECTS,CONTACT,routeFromHash,createBrief,telegramURL} from './data.js?v=duo1';
 import {mountSilk} from './silk.js';
 import {installEffects} from './effects.js';
 const asset=name=>new URL('./'+name,import.meta.url).href;
