@@ -60,3 +60,10 @@
 .contact-links .button{width:100%;justify-content:space-between}
 #instagram-note{display:block;color:var(--muted);max-width:390px;margin-top:16px;font-size:13px;line-height:1.55}
 @media(max-width:480px){.contact-links{width:100%}}
+
+.brief-channels .button{width:100%;justify-content:space-between;text-align:left;gap:12px;padding:16px 22px}
+.brief-channels svg{flex-shrink:0}
+.brief-channels p{margin:8px 0 20px}
+.brief-actions .text-link{min-height:44px}
+#brief-text{user-select:text;-webkit-user-select:text}
+@media(max-width:480px){.brief-channels .button{padding:14px 16px;font-size:13px}}
