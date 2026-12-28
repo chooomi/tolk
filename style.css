@@ -55,3 +55,8 @@
 .hero-shell .hero-bottom{flex-direction:column;align-items:start;gap:24px}
 .hero-shell .hero-bottom .button{align-self:flex-start}
 }
+
+.contact-links{display:grid;gap:12px;width:fit-content;max-width:100%}
+.contact-links .button{width:100%;justify-content:space-between}
+#instagram-note{display:block;color:var(--muted);max-width:390px;margin-top:16px;font-size:13px;line-height:1.55}
+@media(max-width:480px){.contact-links{width:100%}}
